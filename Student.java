@@ -3,7 +3,7 @@ package anjan;
 public class Student {
 
 	public Student() {
-		// TODO Auto-generated constructor stub
+		// added getter setter 
 	}
 
 	public static void main(String[] args) {
